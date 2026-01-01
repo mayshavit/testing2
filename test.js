@@ -1,0 +1,1 @@
+export const TELEGRAM_TOKEN = "6881683310:ABGKZOh6kNMnkXjFfahddf8p7xnkxHIK6tE";

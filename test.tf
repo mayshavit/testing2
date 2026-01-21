@@ -1,4 +1,4 @@
-resource "aws_s3_bucket" "data3" {
+resource "aws_s3_bucket" "datagf3" {
   # bucket is public
   # bucket is not encrypted
   # bucket does not have access logs
